@@ -19,6 +19,7 @@
                   ]
                }
             ],
+            "TimelineId" : {"type" : "FixedString", "value" : "e5af60a4-8fbf-89a0-525d-95ccbcbfe22e"},
             "UUID" : {"type" : "FixedString", "value" : "74a25c10-3bb9-c132-a598-aa748cf2072e"},
             "category" : {"type" : "LSString", "value" : "Generic NPC Dialog"},
             "nodes" : [
@@ -45,7 +46,7 @@
                               "OriginSound" : [ {} ]
                            }
                         ],
-                        "RollTargetSpeaker" : {"type" : "int32", "value" : -1},
+                        "RollTargetSpeaker" : {"type" : "int32", "value" : 0},
                         "RollType" : {"type" : "string", "value" : "SkillCheck"},
                         "ShowOnce" : {"type" : "bool", "value" : true},
                         "Skill" : {"type" : "string", "value" : "Persuasion"},
@@ -68,7 +69,7 @@
                                                 "TagText" : {
                                                    "handle" : "h925f52a7g166cg0e1agbea7g2ffef8784d1d",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -86,6 +87,7 @@
                               "ValidatedHasValue" : {"type" : "bool", "value" : false}
                            }
                         ],
+                        "addressedspeaker" : {"type" : "int32", "value" : 0},
                         "checkflags" : [ {} ],
                         "children" : [
                            {
@@ -246,7 +248,7 @@
                                                 "TagText" : {
                                                    "handle" : "ha34451ebg7708g9003g034fg9097857752fa",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -419,7 +421,7 @@
                                                 "TagText" : {
                                                    "handle" : "h60169f33ga194g1b17g2c7fg5c4358e3ab61",
                                                    "type" : "TranslatedString",
-                                                   "version" : 1
+                                                   "version" : 5
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -641,7 +643,7 @@
                                                 "TagText" : {
                                                    "handle" : "hf87cd139gd8b5gc4bbg04a7g19b503a69aae",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -802,7 +804,7 @@
                                                 "TagText" : {
                                                    "handle" : "h2a3e9c36g3807gc840gf651g1e282cb54428",
                                                    "type" : "TranslatedString",
-                                                   "version" : 1
+                                                   "version" : 5
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -964,7 +966,7 @@
                                                 "TagText" : {
                                                    "handle" : "h1a0f4b3bg25c6g923fg029fg2eca275e223f",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -1199,7 +1201,7 @@
                                                 "TagText" : {
                                                    "handle" : "h319d5812g605fgfd5ag39c5gc3930072abb4",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -1377,7 +1379,7 @@
                                                 "TagText" : {
                                                    "handle" : "h2b3218c1g4919gb61ege765g180e616b1bb5",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -1551,7 +1553,7 @@
                                                 "TagText" : {
                                                    "handle" : "hdf3bc900gd85eg1f17ga217gd9697f5870fc",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -1724,7 +1726,7 @@
                                                 "TagText" : {
                                                    "handle" : "h80c622a3gf19cgef1ag1064g9f2041a48330",
                                                    "type" : "TranslatedString",
-                                                   "version" : 3
+                                                   "version" : 7
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }
@@ -1902,7 +1904,7 @@
                                                 "TagText" : {
                                                    "handle" : "hb1c70369g07b1g90f2g6fc0g061e0e23ca89",
                                                    "type" : "TranslatedString",
-                                                   "version" : 2
+                                                   "version" : 6
                                                 },
                                                 "stub" : {"type" : "bool", "value" : true}
                                              }

@@ -1,0 +1,734 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Root>
+  <Timeline Id="3ba89363-6ccf-41aa-9b36-1f1a6794a224" DialogResourceId="a4876f97-0bdd-846c-b84d-c9b6993e8a72" AllowedPeanutTypes="Emotion, Attitude, LookAt">
+    <GenerationMetadata FullGenerationTimestamp="1780001523" />
+    <TimelinePosition />
+    <Tracks>
+      <Track Name="Camera Shots" TrackId="9f46f243-137c-475e-9b7f-9b750243b18f" Type="ComponentTrackCameraShot" />
+      <Track Name="Speakers" TrackId="18a466a2-81a0-45ce-8924-75b6df91ba55" IsExpanded="true" Type="FolderTrack">
+        <Track Name="Rik the Bouncer(PTM_SkillCheck_Gameplay_TavernBouncerSkeleton_000)" TrackId="b2e6ef62-b5e6-43ad-bba8-3729d783d70e" IsExpanded="true" ActorType="character" ActorId="da5a445f-1919-4539-95db-2e658693a52b" AssignedActorId="00000000-0000-0000-0000-000000000000" SceneActorType="Additional" SpeakerMappingId="80506730-10e5-45dd-b19f-6005e0f9dd2c" Type="ActorTrackSpeaker">
+          <Track Name="Voice" TrackId="60a68154-6be8-4d56-b863-5416cf45dd77" Type="ComponentTrackVoice" />
+          <Track Name="Look At Event" TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b" Type="ComponentTrackLookAtEvent" />
+          <Track Name="Emotion Event" TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de" Type="ComponentTrackEmotionEvent" />
+          <Track Name="Attitude Event" TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067" Type="ComponentTrackAttitudeEvent" />
+          <Track Name="Show Weapon" TrackId="b58d21b4-59d2-459f-b4b7-964360293438" Type="ComponentTrackShowWeapon" />
+          <Track Name="Foot IK" TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae" Type="ComponentTrackPhysics" />
+          <CustomActorData Type="CustomActorSoundData" />
+          <ActorEndState />
+          <ActorIdleOverrideData />
+          <BehaviourActorStartCondition />
+        </Track>
+        <Track Name="GROUP_Players" TrackId="a0a91bab-ff15-4410-91d1-757f5dc86e9e" IsExpanded="true" ActorType="character" ActorId="81c48711-d7cc-4a3d-9e49-665eb915c15c" AssignedActorId="00000000-0000-0000-0000-000000000000" SpeakerId="1" IsPlayer="true" SceneActorType="Initiator" SpeakerMappingId="e4df3170-2696-4d77-b486-704aa9bf1c47" Type="ActorTrackSpeaker">
+          <Track Name="Voice" TrackId="07893eb8-1252-4278-a718-9a0c5561355e" Type="ComponentTrackVoice" />
+          <Track Name="Look At Event" TrackId="9c910692-3619-4a24-9653-5824c076237c" Type="ComponentTrackLookAtEvent" />
+          <Track Name="Emotion Event" TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" Type="ComponentTrackEmotionEvent" />
+          <Track Name="Attitude Event" TrackId="9bace742-8deb-42b7-b15e-1d61b4525132" Type="ComponentTrackAttitudeEvent" />
+          <Track Name="Show Weapon" TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf" Type="ComponentTrackShowWeapon" />
+          <Track Name="Foot IK" TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a" Type="ComponentTrackPhysics" />
+          <CustomActorData Type="CustomActorSoundData" />
+          <ActorEndState />
+          <ActorIdleOverrideData />
+          <BehaviourActorStartCondition />
+        </Track>
+      </Track>
+      <Track Name="Peanuts" TrackId="87f73b2f-b33a-46a7-a2f7-12123ba6ef94" Type="PeanutFolderTrack">
+        <Track Name="Peanut 1" TrackId="7631a192-17f4-40d1-baf4-50637eff9492" ActorType="peanut" ActorId="7631a192-17f4-40d1-baf4-50637eff9492" AssignedActorId="19dc6cab-aa38-4f09-b9cf-546e1c0ecb8a" PeanutSlotIndex="0" ActorOverride="00000000-0000-0000-0000-000000000000" Type="PeanutTrack">
+          <Track Name="Look At Event" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015" Type="ComponentTrackLookAtEvent" />
+          <Track Name="Emotion Event" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990" Type="ComponentTrackEmotionEvent" />
+          <Track Name="Attitude Event" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3" Type="ComponentTrackAttitudeEvent" />
+          <CustomActorData Type="CustomActorSoundData" />
+          <ActorEndState />
+          <ActorIdleOverrideData />
+          <BehaviourActorStartCondition />
+        </Track>
+        <Track Name="Peanut 2" TrackId="ad52ad47-cf4b-455d-a5eb-bf682c77c922" ActorType="peanut" ActorId="ad52ad47-cf4b-455d-a5eb-bf682c77c922" AssignedActorId="19dc6cab-aa38-4f09-b9cf-546e1c0ecb8a" PeanutSlotIndex="1" ActorOverride="00000000-0000-0000-0000-000000000000" Type="PeanutTrack">
+          <Track Name="Look At Event" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5" Type="ComponentTrackLookAtEvent" />
+          <Track Name="Emotion Event" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e" Type="ComponentTrackEmotionEvent" />
+          <Track Name="Attitude Event" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5" Type="ComponentTrackAttitudeEvent" />
+          <CustomActorData Type="CustomActorSoundData" />
+          <ActorEndState />
+          <ActorIdleOverrideData />
+          <BehaviourActorStartCondition />
+        </Track>
+        <Track Name="Peanut 3" TrackId="b5913f0d-2915-49cf-9310-c4677a809e45" ActorType="peanut" ActorId="b5913f0d-2915-49cf-9310-c4677a809e45" AssignedActorId="19dc6cab-aa38-4f09-b9cf-546e1c0ecb8a" PeanutSlotIndex="2" ActorOverride="00000000-0000-0000-0000-000000000000" Type="PeanutTrack">
+          <Track Name="Look At Event" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79" Type="ComponentTrackLookAtEvent" />
+          <Track Name="Emotion Event" TrackId="614fbe11-b636-4240-943f-1480e15184c1" Type="ComponentTrackEmotionEvent" />
+          <Track Name="Attitude Event" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773" Type="ComponentTrackAttitudeEvent" />
+          <CustomActorData Type="CustomActorSoundData" />
+          <ActorEndState />
+          <ActorIdleOverrideData />
+          <BehaviourActorStartCondition />
+        </Track>
+      </Track>
+      <Track Name="Camera 13" TrackId="2e2e0bd4-2f81-4f63-972a-1697417427b0" ActorType="scenecam" ActorId="b37d38ca-a98e-458a-a807-1fcfc821ea44" AssignedActorId="00000000-0000-0000-0000-000000000000" SceneCameraId="d39e329f-efae-4287-93c3-fe0c0f587d64" Type="ActorTrackSceneCamera">
+        <CustomActorData Type="CustomActorSoundData" />
+        <ActorEndState />
+        <ActorIdleOverrideData />
+        <BehaviourActorStartCondition />
+      </Track>
+      <Track Name="cam_player_CU" TrackId="ace06267-6123-4230-a78d-05f181bfbcf6" ActorType="scenecam" ActorId="df3573c4-39e9-4916-aeca-60bc415152a7" AssignedActorId="00000000-0000-0000-0000-000000000000" SceneCameraId="1685fcac-4da6-4cb6-a262-6ffe752e21bc" SceneCameraAttachTo="a0a91bab-ff15-4410-91d1-757f5dc86e9e" SceneCameraLookAt="a0a91bab-ff15-4410-91d1-757f5dc86e9e" Type="ActorTrackSceneCamera">
+        <CustomActorData Type="CustomActorSoundData" />
+        <ActorEndState />
+        <ActorIdleOverrideData />
+        <BehaviourActorStartCondition />
+      </Track>
+      <Track Name="Q_cam_player_WIDE" TrackId="4db954cd-d423-4b32-be3b-cdf66eb56e4a" ActorType="scenecam" ActorId="9db65da4-9dfd-41fe-b78e-9456f5483fa7" AssignedActorId="00000000-0000-0000-0000-000000000000" SceneCameraId="c2bfd699-9613-4378-96c7-637e351f4b26" SceneCameraAttachTo="a0a91bab-ff15-4410-91d1-757f5dc86e9e" SceneCameraLookAt="a0a91bab-ff15-4410-91d1-757f5dc86e9e" Type="ActorTrackSceneCamera">
+        <CustomActorData Type="CustomActorSoundData" />
+        <ActorEndState />
+        <ActorIdleOverrideData />
+        <BehaviourActorStartCondition />
+      </Track>
+      <Track Name="Camera 14" TrackId="2e940f2a-ec0e-4525-9f32-7cddca9396c5" ActorType="scenecam" ActorId="bc4be7f4-bfad-41bf-aac3-c3adaf646cce" AssignedActorId="00000000-0000-0000-0000-000000000000" SceneCameraId="2f5f9dce-1b37-43c5-8452-07d3f0125984" Type="ActorTrackSceneCamera">
+        <CustomActorData Type="CustomActorSoundData" />
+        <ActorEndState />
+        <ActorIdleOverrideData />
+        <BehaviourActorStartCondition />
+      </Track>
+    </Tracks>
+    <Sequences>
+      <Sequence Id="2b093761-29ad-4d97-a5b1-389196712bec" Name="Sequence 1 - Greeting" DialogNodeColor="#FF2E8B57" TimeDuration="5.5">
+        <DialogNodeReference DialogNodeId="73753e9a-b71a-c391-14ee-69a0fe36b40c" ReferenceId="73753e9a-b71a-c391-14ee-69a0fe36b40c" />
+        <Components TrackId="9f46f243-137c-475e-9b7f-9b750243b18f">
+          <Component ComponentId="e55716e6-c588-4772-87fa-52a988bc4ac2" TimeStart="2.75" ΔTimeDuration="2.75" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer />
+          </Component>
+          <Component ComponentId="ec9cf5bd-9c0d-4ca4-a615-29639cf8801d" ΔTimeDuration="2.75" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="2e2e0bd4-2f81-4f63-972a-1697417427b0" />
+            </CameraContainer>
+          </Component>
+        </Components>
+        <Components TrackId="60a68154-6be8-4d56-b863-5416cf45dd77">
+          <Component ComponentId="824d18b1-a2a9-4963-8869-fe35aad93623" TimeDuration="5.5" FaceTech="FaceFX" HoldMocap="true" PerformanceFade="2" FadeIn="0" PerformanceDrift="None" SeparateFades="false">
+            <DialogNodeReference DialogNodeId="73753e9a-b71a-c391-14ee-69a0fe36b40c" ReferenceId="73753e9a-b71a-c391-14ee-69a0fe36b40c" />
+          </Component>
+        </Components>
+        <Components TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b">
+          <Component ComponentId="b6d775c9-0dab-47c5-b74f-55f463927c97" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Look At Event">
+              <Key ΔTime="0" Id="c20e5f1d-2bc6-4ce2-9fca-79c660f310f8">
+                <Value TargetId="a0a91bab-ff15-4410-91d1-757f5dc86e9e" TargetBone="Head_M" TrackingMode="Recenter" LookAtMode="Head" LookAtInterpMode="EaseInOut" TurnMode="Forced" TurnSpeedMultiplier="1" TorsoTurnSpeedMultiplier="1" HeadTurnSpeedMultiplier="0.1" ResetEvent="true" Offset="0; 0; 0" IsEyeOverrideEnabled="false" EyeOverrideTargetId="00000000-0000-0000-0000-000000000000" EyeOverrideTargetBone="" EyeOverrideOffset="0; 0; 0" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de">
+          <Component ComponentId="7a297719-6276-4814-afb0-9a88157dd694" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Emotion Event">
+              <Key ΔTime="0" Id="d7754850-10d7-4608-81a8-ede7c0b72f87">
+                <Value Emotion="Neutral" Variation="0" IsSustainedEmotion="true" AppliesMaterials="true" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067">
+          <Component ComponentId="94c1b479-4f0c-4840-9476-98b042c01162" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Attitude Event">
+              <Key Time="0" Id="beb47598-4e4e-49f7-a7db-2f31fa8ad8d4">
+                <Value Pose="88f49c59-3a8c-49d7-b3e8-ed731abaafeb" Transition="00000000-0000-0000-0000-000000000000" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="b58d21b4-59d2-459f-b4b7-964360293438">
+          <Component ComponentId="98001379-5a87-44ea-9996-8fe6b334c1f1" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Show Weapon">
+              <Key Time="0" Id="d49716ec-77cc-4cf7-8af0-3a8a95e4c6eb" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae">
+          <Component ComponentId="4dac89e4-6f64-4338-a52c-90e4ff63a03d" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Foot IK">
+              <Key Time="0" Id="cfcf01e1-d7b2-408c-b9c9-ff4a05ee0253" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="9c910692-3619-4a24-9653-5824c076237c">
+          <Component ComponentId="640cef9e-d6e7-4cbe-acd7-4f7dba2e1cec" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Look At Event">
+              <Key ΔTime="0" Id="b6f995b5-275f-4f9a-8e6e-89190b431f59">
+                <Value TargetId="b2e6ef62-b5e6-43ad-bba8-3729d783d70e" TargetBone="Head_M" TrackingMode="Recenter" LookAtMode="Head" LookAtInterpMode="EaseInOut" TurnMode="Forced" TurnSpeedMultiplier="1" TorsoTurnSpeedMultiplier="1" HeadTurnSpeedMultiplier="0.1" ResetEvent="true" Offset="0; 0; 0" IsEyeOverrideEnabled="false" EyeOverrideTargetId="00000000-0000-0000-0000-000000000000" EyeOverrideTargetBone="" EyeOverrideOffset="0; 0; 0" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec">
+          <Component ComponentId="ba99549e-b9bb-4ee8-a70a-f61d6a4b04ef" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Emotion Event">
+              <Key Time="0" Id="e8be399a-e82a-4827-8085-783d5d3f2975">
+                <Value Emotion="Neutral" Variation="0" IsSustainedEmotion="true" AppliesMaterials="true" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="9bace742-8deb-42b7-b15e-1d61b4525132">
+          <Component ComponentId="674a31e6-72bc-43a1-b043-5a0ca1fb33e3" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Attitude Event">
+              <Key Time="0" Id="149f4546-902e-48d4-9fd9-b4c349ba7fa0">
+                <Value Pose="7f6ccd67-aa7d-4803-ad7f-629c7783e83f" Transition="00000000-0000-0000-0000-000000000000" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf">
+          <Component ComponentId="1dadbec7-1491-4c1b-bef5-fbf09f1eac99" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Show Weapon">
+              <Key Time="0" Id="106d69f4-dbab-4c31-90df-c80e96d8d8a8" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a">
+          <Component ComponentId="48292171-7396-43f5-8c37-4169b78d3f9e" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Foot IK">
+              <Key Time="0" Id="ccafef8b-b4d8-48d7-a221-4772cb91af01" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015">
+          <Component ComponentId="10fef8f3-5d87-4eab-8ae9-1a69037c1557" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990">
+          <Component ComponentId="c7efb7b2-ffad-45b0-9963-62381c412ad2" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3">
+          <Component ComponentId="6889a90f-2308-4f2d-905b-cedb409a7425" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5">
+          <Component ComponentId="33d197ff-c575-4daf-b92a-60f77b28a3da" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e">
+          <Component ComponentId="f3c80ea9-6f4f-4290-b09d-5f3622dd4f8e" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5">
+          <Component ComponentId="4424fb6b-1fd1-4f54-8bb3-390812338fa9" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79">
+          <Component ComponentId="69c6b366-5a77-466f-b5f6-3c8f72ef6458" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="614fbe11-b636-4240-943f-1480e15184c1">
+          <Component ComponentId="396f2fd9-dbbb-477a-b5cb-288a882663ae" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773">
+          <Component ComponentId="0d385afb-003b-4241-bcf8-e498d4900071" IsInfinite="true" TimeDuration="1" />
+        </Components>
+      </Sequence>
+      <Sequence Id="c7ba9bb9-6748-4b37-8b22-70c1d83fd533" Name="Sequence 2 - Greeting" DialogNodeColor="#FF2E8B57" TimeDuration="5.5">
+        <DialogNodeReference DialogNodeId="f979e6d9-8758-20c7-d14f-9e8ad80da500" ReferenceId="f979e6d9-8758-20c7-d14f-9e8ad80da500" />
+        <Components TrackId="9f46f243-137c-475e-9b7f-9b750243b18f">
+          <Component ComponentId="cf35a782-731d-4195-ab84-a4891d1aaa68" TimeStart="2.17" ΔTimeDuration="2.2" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="2e2e0bd4-2f81-4f63-972a-1697417427b0" />
+            </CameraContainer>
+          </Component>
+          <Component ComponentId="4284b039-c637-4f24-acbd-e8ee9b01fb48" TimeStart="0.15" ΔTimeDuration="2.02" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="4db954cd-d423-4b32-be3b-cdf66eb56e4a" />
+            </CameraContainer>
+          </Component>
+        </Components>
+        <Components TrackId="60a68154-6be8-4d56-b863-5416cf45dd77">
+          <Component ComponentId="6f0aabaa-f16e-43c1-bfa7-be2eb38c0ce0" TimeDuration="5.5" FaceTech="FaceFX" HoldMocap="true" PerformanceFade="2" FadeIn="0" PerformanceDrift="None" SeparateFades="false">
+            <DialogNodeReference DialogNodeId="f979e6d9-8758-20c7-d14f-9e8ad80da500" ReferenceId="f979e6d9-8758-20c7-d14f-9e8ad80da500" />
+          </Component>
+        </Components>
+        <Components TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b">
+          <Component ComponentId="42ec1699-7609-4691-b279-f54961cc60bc" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Look At Event">
+              <Key ΔTime="0" Id="a6c8836d-ff73-44e6-ab35-1389c4fae65a">
+                <Value TargetId="a0a91bab-ff15-4410-91d1-757f5dc86e9e" TargetBone="Head_M" TrackingMode="Recenter" LookAtMode="Head" LookAtInterpMode="EaseInOut" TurnMode="Forced" TurnSpeedMultiplier="1" TorsoTurnSpeedMultiplier="1" HeadTurnSpeedMultiplier="0.1" ResetEvent="true" Offset="0; 0; 0" IsEyeOverrideEnabled="false" EyeOverrideTargetId="00000000-0000-0000-0000-000000000000" EyeOverrideTargetBone="" EyeOverrideOffset="0; 0; 0" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de">
+          <Component ComponentId="d4db5c97-117b-42ec-a92d-709a7c029088" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Emotion Event">
+              <Key Time="0" Id="373d71b9-061d-4f48-baba-c3d41292f5f1">
+                <Value Emotion="Neutral" Variation="0" IsSustainedEmotion="true" AppliesMaterials="true" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067">
+          <Component ComponentId="08f9ebe9-a7a8-40b6-ac7b-16846fc2b18a" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Attitude Event">
+              <Key Time="0" Id="7caa27c8-8365-4e5d-bc3d-9f66dc1918c7">
+                <Value Pose="88f49c59-3a8c-49d7-b3e8-ed731abaafeb" Transition="00000000-0000-0000-0000-000000000000" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="b58d21b4-59d2-459f-b4b7-964360293438">
+          <Component ComponentId="cd3b6a6a-bb1c-4daf-82cf-8dc33d5c43ca" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Show Weapon">
+              <Key Time="0" Id="88d84367-7c4a-45e1-9883-a2e0a9df141c" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae">
+          <Component ComponentId="1d384153-a51c-4f73-8e53-ff9201a70460" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Foot IK">
+              <Key Time="0" Id="70f5c0de-cdd6-4ce2-8177-e13ee1aee683" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="9c910692-3619-4a24-9653-5824c076237c">
+          <Component ComponentId="42b0cb95-4888-44e1-9e47-94e37d3d8a02" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Look At Event">
+              <Key ΔTime="0" Id="813a61db-285e-41b3-8191-43ca01d3c3d7">
+                <Value TargetId="b2e6ef62-b5e6-43ad-bba8-3729d783d70e" TargetBone="Head_M" TrackingMode="Recenter" LookAtMode="Head" LookAtInterpMode="EaseInOut" TurnMode="Forced" TurnSpeedMultiplier="1" TorsoTurnSpeedMultiplier="1" HeadTurnSpeedMultiplier="0.1" ResetEvent="true" Offset="0; 0; 0" IsEyeOverrideEnabled="false" EyeOverrideTargetId="00000000-0000-0000-0000-000000000000" EyeOverrideTargetBone="" EyeOverrideOffset="0; 0; 0" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec">
+          <Component ComponentId="5b59eff5-55f5-4016-a838-6f67498a982d" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Emotion Event">
+              <Key Time="0" Id="eb1a7112-ff5e-4544-a33b-5eb96327f8e1">
+                <Value Emotion="Neutral" Variation="0" IsSustainedEmotion="true" AppliesMaterials="true" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="9bace742-8deb-42b7-b15e-1d61b4525132">
+          <Component ComponentId="f381e93a-5ef9-40ed-8891-c4cec0445047" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Attitude Event">
+              <Key Time="0" Id="94cac5e1-576b-487e-a473-0501a04b7f3e">
+                <Value Pose="7f6ccd67-aa7d-4803-ad7f-629c7783e83f" Transition="00000000-0000-0000-0000-000000000000" />
+              </Key>
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf">
+          <Component ComponentId="9e61f4a3-ce5d-468f-a76c-c843d48c1de7" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Show Weapon">
+              <Key Time="0" Id="3b7834bc-424e-4ac0-8924-ba6359baa845" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a">
+          <Component ComponentId="a7bf6eb3-c613-4a45-8a8e-31040938e0b5" IsInfinite="true" TimeDuration="1">
+            <Channel Name="Foot IK">
+              <Key Time="0" Id="851fbae7-c76e-453c-ae5e-ba5be4a25267" Value="True" />
+            </Channel>
+          </Component>
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015">
+          <Component ComponentId="7aa2ad74-54e5-461b-b306-1a9988831e3a" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990">
+          <Component ComponentId="dc515b5d-0540-42a1-b732-91208b4ab59f" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3">
+          <Component ComponentId="3546ee4d-db7d-4557-9ff9-c470b04cec28" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5">
+          <Component ComponentId="9c5dba57-dee6-4aa6-a122-5b4d1730969a" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e">
+          <Component ComponentId="4e13ec22-2fe8-4ba7-a03d-6727ff2ff124" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5">
+          <Component ComponentId="c7a71540-1546-4090-9a0e-79c2f99f0930" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79">
+          <Component ComponentId="ed48cdb4-ce92-469d-b9fd-22c642ebc0ae" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="614fbe11-b636-4240-943f-1480e15184c1">
+          <Component ComponentId="55b32d02-eace-4f98-aba2-11e0c8bdfdf3" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773">
+          <Component ComponentId="0d5098bb-606b-4a09-94d0-37ce5d970a3f" IsInfinite="true" TimeDuration="1" />
+        </Components>
+      </Sequence>
+      <Sequence Id="fa286ad2-22e4-4bc1-bac2-da5984899c40" Name="Sequence 3 - Answer" DialogNodeColor="#FFF4A460" TimeDuration="5.5">
+        <DialogNodeReference DialogNodeId="7a25ff5f-711f-2151-2a16-370a90331105" ReferenceId="7a25ff5f-711f-2151-2a16-370a90331105" />
+        <Components TrackId="9f46f243-137c-475e-9b7f-9b750243b18f">
+          <Component ComponentId="f19f33d9-8a08-4088-9d42-fef96bf113f5" TimeStart="1.25" ΔTimeDuration="1.25" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="2e2e0bd4-2f81-4f63-972a-1697417427b0" />
+            </CameraContainer>
+          </Component>
+          <Component ComponentId="dd076491-3d1a-4313-8720-cb8426e5f4da" ΔTimeDuration="1.25" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true" IsJCutEnabled="true" JCutLength="1">
+            <CameraContainer>
+              <Camera CameraId="4db954cd-d423-4b32-be3b-cdf66eb56e4a" />
+            </CameraContainer>
+          </Component>
+        </Components>
+        <Components TrackId="60a68154-6be8-4d56-b863-5416cf45dd77">
+          <Component ComponentId="59c55ddd-aae1-401e-9ab7-ca4ad337731c" TimeDuration="5" FaceTech="FaceFX" HoldMocap="true" PerformanceFade="2" FadeIn="2" PerformanceDrift="None" SeparateFades="false">
+            <DialogNodeReference DialogNodeId="7a25ff5f-711f-2151-2a16-370a90331105" ReferenceId="7a25ff5f-711f-2151-2a16-370a90331105" />
+          </Component>
+        </Components>
+        <Components TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b">
+          <Component ComponentId="e2443348-5d32-4683-9319-d2e5692f7ed6" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de">
+          <Component ComponentId="e0cc2726-878a-433d-b863-6866a9837e28" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067">
+          <Component ComponentId="94c499d2-1e95-449c-94e1-1f0ae6abbcd5" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b58d21b4-59d2-459f-b4b7-964360293438">
+          <Component ComponentId="e8092311-434f-4433-b652-4b83af101496" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae">
+          <Component ComponentId="67489ef7-aa5e-4361-b5ea-54dde7104621" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9c910692-3619-4a24-9653-5824c076237c">
+          <Component ComponentId="098c5aeb-47ce-4da2-9941-c00bc0102c59" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec">
+          <Component ComponentId="150d4f78-0984-437d-8a3c-d3bf83a88e47" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9bace742-8deb-42b7-b15e-1d61b4525132">
+          <Component ComponentId="a961fc54-2644-4542-a344-c01874e03b04" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf">
+          <Component ComponentId="6e2962d6-223e-43a7-93b7-6207e928c581" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a">
+          <Component ComponentId="cb5cbed8-1b6a-4d8d-8951-7fe008ff334a" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015">
+          <Component ComponentId="c3543e58-415e-477f-addd-3a8f888145f4" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990">
+          <Component ComponentId="7ff0f2b7-c0c3-4852-820d-ffdde2d6b9c7" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3">
+          <Component ComponentId="7d925b29-edc0-4fb0-a1d3-a8720653d3fd" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5">
+          <Component ComponentId="56029cfb-ae70-4015-848a-58ffccc0c5e5" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e">
+          <Component ComponentId="b800184e-cfe2-431b-885f-67d9b4a138b7" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5">
+          <Component ComponentId="25470aa6-2d6b-4aa9-b4c2-e2dc7e73ac32" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79">
+          <Component ComponentId="af38abee-51d3-471c-b12a-97d68f7a5afe" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="614fbe11-b636-4240-943f-1480e15184c1">
+          <Component ComponentId="4e390c82-0fc9-4d1b-82be-6b37421dcc20" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773">
+          <Component ComponentId="5a77411b-d845-4811-bca6-e7cbd65110ad" IsInfinite="true" TimeDuration="1" />
+        </Components>
+      </Sequence>
+      <Sequence Id="a1da92b0-d8e3-4850-b393-8efad1bffe97" Name="Sequence 4 - Answer" DialogNodeColor="#FFF4A460" TimeDuration="6.26">
+        <DialogNodeReference DialogNodeId="f1480169-944b-18d8-d67b-136c1d50e440" ReferenceId="f1480169-944b-18d8-d67b-136c1d50e440" />
+        <Components TrackId="9f46f243-137c-475e-9b7f-9b750243b18f">
+          <Component ComponentId="d904b726-f8ef-462d-ae79-cdffe57c3c72" TimeDuration="5.76" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer />
+          </Component>
+        </Components>
+        <Components TrackId="60a68154-6be8-4d56-b863-5416cf45dd77">
+          <Component ComponentId="2cccb9cd-ce36-4891-9609-41c54e629de6" TimeDuration="5.76" FaceTech="FaceFX" HoldMocap="true" PerformanceFade="2" FadeIn="2" PerformanceDrift="None" SeparateFades="false">
+            <DialogNodeReference DialogNodeId="f1480169-944b-18d8-d67b-136c1d50e440" ReferenceId="f1480169-944b-18d8-d67b-136c1d50e440" />
+          </Component>
+        </Components>
+        <Components TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b">
+          <Component ComponentId="88a533dd-d674-44be-a5d3-42998e93db65" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de">
+          <Component ComponentId="225664ec-4807-47cb-be07-7e8f5c547801" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067">
+          <Component ComponentId="2357bf7b-7afe-4069-a5f3-a3e6bc0bb504" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b58d21b4-59d2-459f-b4b7-964360293438">
+          <Component ComponentId="071f2b6e-4345-4d0b-aeed-32715eb171b8" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae">
+          <Component ComponentId="44bb0caa-a5c1-499a-a338-4ca8507cd44a" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9c910692-3619-4a24-9653-5824c076237c">
+          <Component ComponentId="7a62509a-75d9-42be-88ec-4b23181255aa" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec">
+          <Component ComponentId="086cf1c3-8b29-4b32-ac25-314beac48e76" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9bace742-8deb-42b7-b15e-1d61b4525132">
+          <Component ComponentId="7afae550-3cc9-4ffd-a6d1-fe82e4dc4d3e" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf">
+          <Component ComponentId="ec37ea99-e42b-4884-9a37-985a53856058" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a">
+          <Component ComponentId="1dbdbafd-3354-4f13-8f73-797c4fb3a0d5" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015">
+          <Component ComponentId="54e1f053-8f61-4866-86d5-26bb7b645f97" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990">
+          <Component ComponentId="46b3892c-b0d0-4e16-9cc9-bda449085e7f" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3">
+          <Component ComponentId="78a17ddd-cba8-46bb-bf36-bab69d155dfb" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5">
+          <Component ComponentId="268ad325-6588-4a65-a155-d3764ab10156" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e">
+          <Component ComponentId="bd169eb3-908b-48cf-b021-fe2d7660a890" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5">
+          <Component ComponentId="da3b2d78-f80d-4a05-a6b0-e783c877145e" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79">
+          <Component ComponentId="0c662fbb-2217-4841-9ba6-837d3c61d885" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="614fbe11-b636-4240-943f-1480e15184c1">
+          <Component ComponentId="e0817366-c932-4fd4-ad36-c0c28b21e233" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773">
+          <Component ComponentId="0cd310b2-870e-465b-b35b-57d00487eedd" IsInfinite="true" TimeDuration="1" />
+        </Components>
+      </Sequence>
+      <Sequence Id="e715c253-914a-437d-93bd-272165b7d112" Name="Sequence 5 - Answer" DialogNodeColor="#FFCD5C5C" TimeDuration="5.5">
+        <DialogNodeReference DialogNodeId="543dc727-c11d-6d5d-82d3-6d5a4a19cd69" ReferenceId="543dc727-c11d-6d5d-82d3-6d5a4a19cd69" />
+        <Components TrackId="9f46f243-137c-475e-9b7f-9b750243b18f">
+          <Component ComponentId="d21455c0-0142-446e-b5e3-07b5a4ffe2fd" TimeStart="2.5" ΔTimeDuration="2.5" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer />
+          </Component>
+          <Component ComponentId="6bcdb6aa-3c13-4504-ab07-b2fee6cdcc77" ΔTimeDuration="2.5" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="2e940f2a-ec0e-4525-9f32-7cddca9396c5" />
+            </CameraContainer>
+          </Component>
+        </Components>
+        <Components TrackId="60a68154-6be8-4d56-b863-5416cf45dd77">
+          <Component ComponentId="ed4654da-3ef0-43ff-8c1c-81db92add409" TimeDuration="5" FaceTech="FaceFX" HoldMocap="true" PerformanceFade="2" FadeIn="2" FadeOut="3" PerformanceDrift="None" SeparateFades="false">
+            <DialogNodeReference DialogNodeId="543dc727-c11d-6d5d-82d3-6d5a4a19cd69" ReferenceId="543dc727-c11d-6d5d-82d3-6d5a4a19cd69" />
+          </Component>
+        </Components>
+        <Components TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b">
+          <Component ComponentId="1894d4d4-c0e9-432e-9ff9-23ef35a8cc4e" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de">
+          <Component ComponentId="715e2e5f-c2db-4b73-9e9e-55fd1ea57476" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067">
+          <Component ComponentId="98340456-0de2-41d4-a409-e64e374a2668" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b58d21b4-59d2-459f-b4b7-964360293438">
+          <Component ComponentId="f3f19153-aacb-46f4-937a-9c58b74ff023" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae">
+          <Component ComponentId="f939fa88-b8fa-4831-b98c-bf41afa6beb7" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9c910692-3619-4a24-9653-5824c076237c">
+          <Component ComponentId="fb80327d-b10e-431c-bcc4-5ba249feb4bb" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec">
+          <Component ComponentId="99edf7aa-7284-4caf-aa08-e2d5fce71d33" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9bace742-8deb-42b7-b15e-1d61b4525132">
+          <Component ComponentId="f1a715d7-732f-4a7b-97a9-4448e5a36074" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf">
+          <Component ComponentId="541e8a5d-3f85-4a27-81f2-40d3c8a83cca" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a">
+          <Component ComponentId="40b374b2-cd3a-43e2-ace1-706e70f3bec7" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015">
+          <Component ComponentId="fb7e1b1f-fbcd-46ed-af09-4a796a6a5f10" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990">
+          <Component ComponentId="dc9769e0-fd60-477a-8c6a-d042c42b84d9" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3">
+          <Component ComponentId="24c22fd0-474b-43b0-a4dd-bb38c7aa7e74" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5">
+          <Component ComponentId="088923dc-d0ac-40bf-9a0d-9f7a052c9fd2" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e">
+          <Component ComponentId="cafbac57-317a-437a-ac6a-391a7bf46d2b" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5">
+          <Component ComponentId="0590957d-5da6-41b8-9219-6f6301c47c67" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79">
+          <Component ComponentId="62340166-5672-4f59-ae69-a21c388375b7" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="614fbe11-b636-4240-943f-1480e15184c1">
+          <Component ComponentId="72c4f2f5-ec47-49fd-a2b3-baec2ea3c980" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773">
+          <Component ComponentId="ce3692bd-5623-4f62-a366-5637004ba090" IsInfinite="true" TimeDuration="1" />
+        </Components>
+      </Sequence>
+      <Sequence Id="cdcd0daf-3f4f-4e93-9bd4-8894aa69a35b" Name="Sequence 6 - Answer" DialogNodeColor="#FFCD5C5C" TimeDuration="5.5">
+        <DialogNodeReference DialogNodeId="5e54f52b-2b37-5e37-1d3e-5210d2b20f48" ReferenceId="5e54f52b-2b37-5e37-1d3e-5210d2b20f48" />
+        <Components TrackId="9f46f243-137c-475e-9b7f-9b750243b18f">
+          <Component ComponentId="9c896f8e-dc0d-49d5-b7b9-3b87a1e2268e" TimeStart="2.5" ΔTimeDuration="2.5" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer />
+          </Component>
+          <Component ComponentId="eb36efd9-af11-4b6d-8d28-d9e0e8cd7adb" TimeStart="1.25" ΔTimeDuration="1.25" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="2e940f2a-ec0e-4525-9f32-7cddca9396c5" />
+            </CameraContainer>
+          </Component>
+          <Component ComponentId="1e816bfe-d025-453d-9282-3aecd96ef8cb" ΔTimeDuration="1.25" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="2e940f2a-ec0e-4525-9f32-7cddca9396c5" />
+            </CameraContainer>
+          </Component>
+        </Components>
+        <Components TrackId="60a68154-6be8-4d56-b863-5416cf45dd77">
+          <Component ComponentId="a90de8f2-cd12-4a16-9c9d-9a2f7bf8d511" TimeDuration="5" FaceTech="FaceFX" HoldMocap="true" PerformanceFade="2" FadeIn="2" FadeOut="3" PerformanceDrift="None" SeparateFades="false">
+            <DialogNodeReference DialogNodeId="5e54f52b-2b37-5e37-1d3e-5210d2b20f48" ReferenceId="5e54f52b-2b37-5e37-1d3e-5210d2b20f48" />
+          </Component>
+        </Components>
+        <Components TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b">
+          <Component ComponentId="8fd52960-142b-4ce5-8365-d8e8feac32ea" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de">
+          <Component ComponentId="33f5e93d-d79f-425c-882f-257430c6c533" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067">
+          <Component ComponentId="13bc995a-f03d-4f60-82a0-d2ef888a5243" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b58d21b4-59d2-459f-b4b7-964360293438">
+          <Component ComponentId="eb315ac4-54b7-48ab-ac7a-233cbca9b6c4" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae">
+          <Component ComponentId="6428e6c3-7a18-4920-92ce-6a954f3d596f" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9c910692-3619-4a24-9653-5824c076237c">
+          <Component ComponentId="6b9a118f-214d-43c3-8a4e-f80e69af7b65" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec">
+          <Component ComponentId="accbd006-e1e7-4e0e-b0e2-d0b1ce7a484f" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9bace742-8deb-42b7-b15e-1d61b4525132">
+          <Component ComponentId="4a4477a6-4c60-4549-bc3e-52777e64c68e" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf">
+          <Component ComponentId="8934e693-5d8a-433a-aff2-30d71664f108" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a">
+          <Component ComponentId="88d49d85-2870-4f85-a404-510a09c9e759" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015">
+          <Component ComponentId="3362f0d2-ab0a-4cf2-a1d2-57f30f04d2e8" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990">
+          <Component ComponentId="65629afa-bb4d-4d6b-91b3-17d39b205784" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3">
+          <Component ComponentId="1ca570ff-8f17-4fa9-af56-c79c19af5a1e" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5">
+          <Component ComponentId="d24d0cd6-8b16-45d1-ad15-450e7c4882ad" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e">
+          <Component ComponentId="0f08c67a-9a21-4d31-b95c-5ac26b27a8a9" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5">
+          <Component ComponentId="60c0e6f6-482e-4bc5-a509-ac2ff3db2e2c" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79">
+          <Component ComponentId="6e70a0e6-fa9c-42c0-b551-b4233766abb8" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="614fbe11-b636-4240-943f-1480e15184c1">
+          <Component ComponentId="11b89688-9acc-4a3f-b598-2bf2aef675dc" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773">
+          <Component ComponentId="c2540abe-99b7-4216-b0c6-fc870a3e1d12" IsInfinite="true" TimeDuration="1" />
+        </Components>
+      </Sequence>
+      <Sequence Id="79775643-d01a-4f60-9129-946458c47d01" Name="Sequence 7 - Answer" DialogNodeColor="#FFCD5C5C" TimeDuration="5.5">
+        <DialogNodeReference DialogNodeId="5fca49bd-37df-af60-bdb9-f315f40c55f0" ReferenceId="5fca49bd-37df-af60-bdb9-f315f40c55f0" />
+        <Components TrackId="9f46f243-137c-475e-9b7f-9b750243b18f">
+          <Component ComponentId="6dcb1a83-b4e1-493c-baa3-04e2751e8461" ΔTimeDuration="3.55" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer />
+          </Component>
+          <Component ComponentId="16505130-98cc-43e8-b2c3-85172d8ac873" TimeStart="3.55" ΔTimeDuration="1.46" AreCamersEdited="true" IsAutomatedLighting="true" IsAutomatedCamera="true" SwitchInterval="5" IsLooping="true">
+            <CameraContainer>
+              <Camera CameraId="ace06267-6123-4230-a78d-05f181bfbcf6" />
+            </CameraContainer>
+          </Component>
+        </Components>
+        <Components TrackId="60a68154-6be8-4d56-b863-5416cf45dd77">
+          <Component ComponentId="a9d3191b-9d27-4e97-aea9-b3643472143d" TimeDuration="5" FaceTech="FaceFX" HoldMocap="true" PerformanceFade="2" FadeIn="2" FadeOut="3" PerformanceDrift="None" SeparateFades="false">
+            <DialogNodeReference DialogNodeId="5fca49bd-37df-af60-bdb9-f315f40c55f0" ReferenceId="5fca49bd-37df-af60-bdb9-f315f40c55f0" />
+          </Component>
+        </Components>
+        <Components TrackId="7d4f63f9-c05a-4da4-859b-410899f8ef8b">
+          <Component ComponentId="f7cfe953-964c-4481-8203-53f175c7b96b" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b8a9ebd7-4ee1-490d-ad19-f4c3442f17de">
+          <Component ComponentId="4ba5be44-956b-4c30-ba4e-cbb573bd1691" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="fb8ee3bb-7a7f-4391-bdc9-7c2a1f175067">
+          <Component ComponentId="db01db5d-cded-4efd-a0f7-2fca3eb7b750" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b58d21b4-59d2-459f-b4b7-964360293438">
+          <Component ComponentId="21eb18a1-ffb6-4dc4-a512-4e594cf93037" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="eeeb559e-c523-4542-830b-96b3a482c4ae">
+          <Component ComponentId="fd94f8ea-7d3d-4ed3-8a14-3e22331e15d8" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9c910692-3619-4a24-9653-5824c076237c">
+          <Component ComponentId="a3222c0c-4c42-4426-b551-1f3609ef5c71" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec">
+          <Component ComponentId="e5f63911-90cd-46c0-b074-e6b7b80c80c8" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="9bace742-8deb-42b7-b15e-1d61b4525132">
+          <Component ComponentId="cd63f1ed-2f0c-4599-aeee-d3cf66b70d52" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="f9dd5a05-ba67-40c6-b4c2-ff9dde64cecf">
+          <Component ComponentId="b52c95dc-2f85-4ff0-896b-8b7a9fb594d2" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components TrackId="1af51ed5-48fd-451c-b0e2-78b430c3b69a">
+          <Component ComponentId="80151e67-f127-41f1-8234-5be8532cd378" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="5fd7ae3e-2bfa-4d6d-a33c-3ffccdce0015">
+          <Component ComponentId="bbe97c4a-3f83-4fda-af64-d53fdddd31c4" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="3b9a41d7-3efa-4dc7-9df6-3dc84d92f990">
+          <Component ComponentId="ff782bb0-eb8e-4f59-b70d-bd758681db1e" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="4e3c5759-5263-4ca1-9813-9c5b38bb23a3">
+          <Component ComponentId="4f0e4b57-fbb1-4ae8-aa6a-7ed8fd4e7c4d" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="f446bdf1-04db-4f14-ba0a-2b9c1a49b2e5">
+          <Component ComponentId="b27b6699-48d1-4eed-adb1-be30d851fef8" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="e3b6b00c-7af7-4642-9f61-c432905ef24e">
+          <Component ComponentId="43c0bb1c-ef18-4a3a-964e-779781ee8185" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="cec59c44-9944-4219-a48c-ceadefcc22b5">
+          <Component ComponentId="38d93e87-0b8b-4474-8c7c-06745f71a314" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9c910692-3619-4a24-9653-5824c076237c" IncludeInTimeline="false" TrackId="374e7dc4-11e8-4b8a-a013-6471eea92e79">
+          <Component ComponentId="f46846cc-6e7d-4e0d-89d8-a48b409781c6" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="b79eeef8-4fbe-4490-b9ea-a9b1fd2385ec" IncludeInTimeline="false" TrackId="614fbe11-b636-4240-943f-1480e15184c1">
+          <Component ComponentId="992e06a1-615e-4aba-b100-5f9afdd792f2" IsInfinite="true" TimeDuration="1" />
+        </Components>
+        <Components ComponentTrackReference="9bace742-8deb-42b7-b15e-1d61b4525132" IncludeInTimeline="false" TrackId="c67ee4cc-90e5-4d3f-95a7-9d841d2ab773">
+          <Component ComponentId="a8413afe-bde7-4703-a7dd-64bff81980b9" IsInfinite="true" TimeDuration="1" />
+        </Components>
+      </Sequence>
+    </Sequences>
+    <Playlists>
+      <Playlist PlaylistType="Dynamic">
+        <Sequences />
+      </Playlist>
+    </Playlists>
+    <FoleySettings ShouldPlay="true" CameraCullingEnabled="true" MinVelocityThreshold="0.2" MaxVelocityThreshold="8" VelocitySpikeThreshold="3.25" VelocityResumeSpikeDetectionThreshold="3.25" MinRotationThreshold="0.2" MaxRotationThreshold="10" RotationSpikeThreshold="2.25" RotationResumeSpikeDetectionThreshold="2.25" ArmorType="Cloth" />
+    <ExposureSettings />
+    <QuestionHoldAutomation OverrideGlobalSettings="true" QuestionHoldAutomationCycleSpeed="-1" />
+    <WorldCinematicSettings PlayCount="1" />
+    <PersistentPreviewSettings />
+  </Timeline>
+</Root>
