@@ -1,0 +1,58 @@
+Version 1
+SubGoalCombiner SGC_AND
+INITSECTION
+
+KBSECTION
+//REGION DialogUnlock
+IF DB_GlobalFlag(PTM_SkillCheck_Gameplay_TavernUnlocked_80d616fa-f5dc-d2c6-6cc3-e0d077bf443d)
+THEN
+Open(DOOR_Double_Slim_City_House_J_Frameless_Top_A_000_91e2f5fa-0be3-4f95-b23b-61c68a4965cb);
+
+IF DB_GlobalFlag(PTM_SkillCheck_Gameplay_TavernUnlocked_80d616fa-f5dc-d2c6-6cc3-e0d077bf443d)
+THEN
+Unlock(DOOR_Double_Slim_City_House_J_Frameless_Top_A_000_91e2f5fa-0be3-4f95-b23b-61c68a4965cb);
+//END_REGION
+
+
+//REGION ButtonUnlock
+IF
+UseFinished(_Player,PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359, 1)
+AND
+IsLocked(DOOR_Double_Slim_City_House_J_Frameless_Top_A_000_91e2f5fa-0be3-4f95-b23b-61c68a4965cb, 1)
+THEN
+PROC_ItemUnlockAndOpen(DOOR_Double_Slim_City_House_J_Frameless_Top_A_000_91e2f5fa-0be3-4f95-b23b-61c68a4965cb);
+
+IF
+UseFinished(_Player,PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359, 1)
+AND
+IsOpened(DOOR_Double_Slim_City_House_J_Frameless_Top_A_000_91e2f5fa-0be3-4f95-b23b-61c68a4965cb, 1)
+THEN
+PROC_ItemCloseAndLock(DOOR_Double_Slim_City_House_J_Frameless_Top_A_000_91e2f5fa-0be3-4f95-b23b-61c68a4965cb, "NOKEY");
+//END_REGION
+
+
+//REGION ButtonHiding
+IF
+EnteredTrigger(_Player, (TRIGGER)PTM_SkillCheck_Gameplay_TriggerStart_2cb263c1-d0ab-40c1-b2f2-34e8df8961cb)
+AND
+DB_Players(_Player)
+THEN
+SetOnStage(PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359,0);
+
+IF
+EnteredTrigger(_Player, (TRIGGER)PTM_SkillCheck_Gameplay_TriggerPerceiveButton_13018903-52e8-494d-923b-aa8c4def9618)
+AND
+DB_Players(_Player)
+THEN
+RequestPassiveRoll(_Player, PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359, "Passive", "Perception", (DIFFICULTYCLASS)HiddenPerception_Trivial_7d16b9fd-d3c3-4693-9d50-ae44b962b4c4, 0, "PTM_Button1_PercepThrow");
+
+PROC
+PROC_RollResult("PTM_Button1_PercepThrow", _Player, PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359, 1)
+THEN
+SetOnStage(PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359,1);
+SetCanInteract(PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359, 1);
+PROC_PlayPerceptionRevealEffect(PUZ_GEN_CONST_Button_B_000_bad0a6e1-3d5a-44ca-9cf9-a8c2a5820359, "PTM_Button1_PercepThrow");
+//END_REGION
+EXITSECTION
+
+ENDEXITSECTION

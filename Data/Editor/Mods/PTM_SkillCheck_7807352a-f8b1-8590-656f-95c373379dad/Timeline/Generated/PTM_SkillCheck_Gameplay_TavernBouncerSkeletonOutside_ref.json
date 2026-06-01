@@ -1,0 +1,22 @@
+{
+  "Flags": {
+    "73753e9a-b71a-c391-14ee-69a0fe36b40c": [ ],
+    "f979e6d9-8758-20c7-d14f-9e8ad80da500": [
+      "PTM_SkillCheck_Gameplay_MetBouncer"
+    ],
+    "7a25ff5f-711f-2151-2a16-370a90331105": [ ],
+    "f1480169-944b-18d8-d67b-136c1d50e440": [ ],
+    "543dc727-c11d-6d5d-82d3-6d5a4a19cd69": [ ],
+    "5e54f52b-2b37-5e37-1d3e-5210d2b20f48": [ ],
+    "5fca49bd-37df-af60-bdb9-f315f40c55f0": [ ]
+  },
+  "Lines": {
+    "73753e9a-b71a-c391-14ee-69a0fe36b40c": "Oi! This is a skele's only establishment!",
+    "f979e6d9-8758-20c7-d14f-9e8ad80da500": "Back again eh? Remember it's skele's only here.",
+    "7a25ff5f-711f-2151-2a16-370a90331105": "You know, bones! Good strong bones like these! Skele's only!",
+    "f1480169-944b-18d8-d67b-136c1d50e440": "If you're like 300, sure. Us freshbones go by skele these days.",
+    "543dc727-c11d-6d5d-82d3-6d5a4a19cd69": "In you go then, my undead friend!",
+    "5e54f52b-2b37-5e37-1d3e-5210d2b20f48": "Seeya then, meaty!",
+    "5fca49bd-37df-af60-bdb9-f315f40c55f0": "What? I can't see it. Get lost!"
+  }
+}
